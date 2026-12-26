@@ -5,3 +5,6 @@ class Student:
         self.grade = grade
 
 student=Student("John", 16, "10th")
+print(student.name)
+print(student.age)
+print(student.grade)
