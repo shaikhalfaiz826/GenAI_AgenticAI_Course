@@ -8,3 +8,5 @@ student=Student("John", 16, "10th")
 print(student.name)
 print(student.age)
 print(student.grade)
+
+list1=list()
